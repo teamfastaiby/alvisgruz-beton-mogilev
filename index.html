@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бетон с доставкой в Могилёве — продажа и доставка бетона | АлвисГруз</title>
+<meta name="description" content="Продажа и доставка бетона миксером в Могилёве и области. Марки М100–М400, расчёт объёма, онлайн-оплата картой, через ЕРИП или по счёту. Тел. +375 (33) 644-44-42.">
+<meta property="og:title" content="Бетон с доставкой в Могилёве — продажа и доставка бетона | АлвисГруз">
+<meta property="og:description" content="Продажа и доставка бетона миксером в Могилёве и области. Марки М100–М400, расчёт объёма, онлайн-оплата картой, через ЕРИП или по счёту. Тел. +375 (33) 644-44-42.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800;900&family=Onest:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23B33A21'/%3E%3Cpath d='M8 20h16M8 13h16' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="hd"><div class="wrap hd__in">
+<a class="logo" href="index.html"><i>АГ</i><span>АлвисГруз · Бетон<s>продажа и доставка · Могилёв</s></span></a>
+<nav class="nav"><a href="index.html" class="on">Главная</a><a href="beton.html">Бетон</a><a href="dostavka.html">Доставка</a><a href="kalkulyator.html">Калькулятор</a><a href="oplata.html">Оплата</a><a href="kontakty.html">Контакты</a></nav>
+<div class="hd__act"><a class="hd__tel" href="tel:+375336444442">+375 (33) 644-44-42</a><a class="btn btn--sm" href="https://wa.me/375336444442" target="_blank" rel="noopener">Заказать</a><button class="burger" aria-label="Меню"><s></s><s></s><s></s></button></div>
+</div></header>
+<section class="hero"><div class="wrap"><div class="hero__grid">
+<div>
+<div class="kick r">Могилёв · Славгородское шоссе 24Вк2</div>
+<h1 class="r">Бетон с доставкой<br><b>по Могилёву и области</b></h1>
+<p class="lead r d1">Продажа и доставка бетона миксером: подбираем марку под задачу, считаем объём, привозим на объект в согласованное время. Оплата картой онлайн, через ЕРИП или по счёту для организаций.</p>
+<div class="hero__btns r d2"><a class="btn" href="kalkulyator.html">Рассчитать объём</a><a class="btn btn--ghost" href="beton.html">Марки бетона</a></div>
+<div class="hero__tags r d3"><span class="tag">М100–М400</span><span class="tag">Доставка миксером</span><span class="tag">Онлайн-оплата</span><span class="tag">Работаем с юрлицами</span></div>
+</div>
+<div class="hero__fig r d2"><img src="assets/img/pour.jpg" alt="Доставка бетона миксером на объект"><div class="hero__badge"><b>Могилёв</b><span>и область</span></div></div>
+</div></div></section><section class="sec sec--white" id="calc"><div class="wrap">
+<div class="sec__hd"><div><div class="mono r">Расчёт</div><h2 class="r d1">Калькулятор бетона</h2><p class="lead r d2">Укажите размеры конструкции — покажем объём. Марку и цену подтвердим по телефону, оплатить можно онлайн.</p></div><a class="btn btn--ghost r d2" href="beton.html">Марки бетона</a></div>
+<div class="calc" id="calcForm">
+<form class="calc__form r d1" onsubmit="return false">
+<div class="fld"><label>Размеры конструкции, метры</label><div class="fld--3">
+<input id="cL" type="text" inputmode="decimal" placeholder="длина" value="10">
+<input id="cW" type="text" inputmode="decimal" placeholder="ширина" value="8">
+<input id="cH" type="text" inputmode="decimal" placeholder="толщина" value="0,2">
+</div></div>
+<div class="fld"><label>Марка бетона</label><div class="grades"><button type="button" class="grade" data-g="M100">M100</button><button type="button" class="grade" data-g="M150">M150</button><button type="button" class="grade" data-g="M200">M200</button><button type="button" class="grade" data-g="M250">M250</button><button type="button" class="grade on" data-g="M300">M300</button><button type="button" class="grade" data-g="M350">M350</button><button type="button" class="grade" data-g="M400">M400</button></div></div>
+<div class="fld"><label>Адрес доставки</label><input id="cAddr" type="text" placeholder="Могилёв, ул. ..."></div>
+<div class="fld"><label>Дата заливки</label><input id="cDate" type="date"></div>
+<button class="btn" id="rGo" type="button">Перейти к заказу</button>
+</form>
+<div class="rcpt r d2">
+<div class="rcpt__hd"><span class="mono">Ваш заказ</span><span class="mono">АлвисГруз</span></div>
+<div class="rcpt__row"><span>Объём бетона</span><b id="rVol">0 м³</b></div>
+<div class="rcpt__row"><span>Марка</span><b id="rGrade">M300</b></div>
+<div class="rcpt__row"><span>Доставка</span><b>миксером</b></div>
+<div class="rcpt__sum"><span class="mono">Стоимость</span><b id="rSum">по счёту</b></div>
+<p class="rcpt__note" id="rNote">Цену считаем по объёму, марке и адресу: менеджер пришлёт счёт и ссылку на оплату.</p>
+</div>
+</div></div></section>
+<section class="sec"><div class="wrap"><div class="sec__hd"><div><div class="mono r">Что возим</div><h2 class="r d1">Бетон под конкретную задачу</h2><p class="lead r d2">Марку подбираем не «на глаз», а по конструкции: от подготовки под фундамент до нагруженного монолита. Подскажем подвижность и фракцию щебня.</p></div><a class="btn btn--ghost r d2" href="beton.html">Все марки</a></div>
+<table class="tbl"><thead><tr><th>Марка</th><th>Класс прочности</th><th>Где применяют</th></tr></thead><tbody><tr><td><b>M100</b></td><td>В7,5</td><td>Подготовка под фундамент, отмостка, временные площадки</td></tr><tr><td><b>M150</b></td><td>В12,5</td><td>Стяжка пола, дорожки, полы по грунту</td></tr><tr><td><b>M200</b></td><td>В15</td><td>Ленточный фундамент, площадки, лестницы</td></tr><tr><td><b>M250</b></td><td>В20</td><td>Фундамент, плиты, нагруженные полы</td></tr><tr><td><b>M300</b></td><td>В22,5</td><td>Монолитные стены, перекрытия, колонны</td></tr><tr><td><b>M350</b></td><td>В25</td><td>Нагруженные монолитные конструкции</td></tr><tr><td><b>M400</b></td><td>В30</td><td>Мосты, гидротехника, особо нагруженные элементы</td></tr></tbody></table>
+</div></section>
+<section class="sec sec--indigo"><div class="wrap"><div class="sec__hd"><div><div class="mono r">Доставка</div><h2 class="r d1" style="color:#fff">Миксером на объект</h2><p class="lead r d2">Привозим бетон в согласованное окно, выгружаем в конструкцию. Заранее уточняем подъезд, чтобы миксер зашёл на площадку без сюрпризов.</p></div><a class="btn r d2" href="dostavka.html">Условия доставки</a></div>
+<div class="grid3">
+<div class="card r d1"><span class="card__n">01</span><h3>Свежий бетон</h3><p>Бетон приезжает с завода и сразу идёт в дело: не схватывается в дороге и не ждёт на объекте.</p></div>
+<div class="card r d2"><span class="card__n">02</span><h3>Подъезд и выгрузка</h3><p>Заранее проверяем, сможет ли миксер подъехать к месту заливки, и сколько времени нужно на выгрузку.</p></div>
+<div class="card r d3"><span class="card__n">03</span><h3>Документы</h3><p>Для организаций: счёт, договор и закрывающие документы. Для частных заказчиков — чек об оплате.</p></div>
+</div></div></section>
+<section class="sec sec--sand"><div class="wrap">
+<div class="sec__hd"><div><div class="mono r">Оплата</div><h2 class="r d1">Как можно оплатить бетон</h2><p class="lead r d2">Картой онлайн, через ЕРИП или по счёту для организаций. Оплата — после подтверждения объёма и графика подачи.</p></div><a class="btn btn--ghost r d2" href="oplata.html">Подробнее об оплате</a></div>
+<div class="pay">
+<div class="pay__c r d1"><i>💳</i><h3>Картой онлайн</h3><p>Оплата банковской картой на защищённой странице платёжного провайдера. Чек приходит на почту.</p><a class="btn btn--sm" href="oplata.html">Как оплатить</a></div>
+<div class="pay__c r d2"><i>📱</i><h3>ЕРИП</h3><p>Оплата из приложения банка по коду. Подходит, если платите со счёта физлица или организации.</p><a class="btn btn--sm btn--ghost" href="oplata.html">Инструкция</a></div>
+<div class="pay__c r d3"><i>🏢</i><h3>По счёту</h3><p>Для юрлиц: выставляем счёт, работаем по договору, закрывающие документы.</p><a class="btn btn--sm btn--ghost" href="oplata.html">Условия</a></div>
+</div></div></section><section class="sec"><div class="wrap"><div class="mono r">Порядок</div><h2 class="r d1">Как проходит заказ бетона</h2><div class="steps"><div class="step r d1"><b>01</b><h3>Заявка</h3><p>Звонок, WhatsApp или заказ через калькулятор — с объёмом и адресом.</p></div><div class="step r d2"><b>02</b><h3>Подбор марки</h3><p>Смотрим, для чего бетон: фундамент, стяжка, монолит. Подбираем марку и подвижность.</p></div><div class="step r d3"><b>03</b><h3>Доставка</h3><p>Миксер привозит бетон на объект в согласованное время, выгружаем в конструкцию.</p></div><div class="step r d3"><b>04</b><h3>Оплата</h3><p>Картой онлайн, через ЕРИП или по счёту. Документы — сразу после оплаты.</p></div></div></div></section>
+<section class="sec sec--white"><div class="wrap"><div class="sec__hd"><div><div class="mono r">С площадки</div><h2 class="r d1">Как это выглядит на объекте</h2></div></div>
+<div class="strip">
+<figure class="r d1"><img src="assets/img/plant.jpg" alt="Завод бетона"><figcaption>Загрузка</figcaption></figure>
+<figure class="r d2"><img src="assets/img/pour.jpg" alt="Заливка фундамента"><figcaption>Заливка</figcaption></figure>
+<figure class="r d3"><img src="assets/img/screed.jpg" alt="Стяжка пола"><figcaption>Стяжка</figcaption></figure>
+</div></div></section>
+<section class="sec"><div class="wrap"><div class="cta r"><div><h2>Нужен бетон на объект?</h2><p>Скажите объём, марку и адрес — посчитаем стоимость и предложим время подачи.</p></div>
+<div class="cta__side"><a class="btn" href="kalkulyator.html">Рассчитать и заказать</a><a class="btn btn--ghost" style="color:#fff;border-color:rgba(255,255,255,.35)" href="tel:+375336444442">+375 (33) 644-44-42</a></div></div></div></section>
+<footer class="ft"><div class="wrap">
+<div class="ft__grid">
+<div>
+<a class="logo" href="index.html" style="color:#fff"><i>АГ</i><span>АлвисГруз · Бетон<s style="color:rgba(255,255,255,.5)">продажа и доставка · Могилёв</s></span></a>
+<p style="margin-top:16px;font-size:14.6px;color:rgba(255,255,255,.7);max-width:34ch">Бетон с доставкой миксером по Могилёву и области. Подбор марки, расчёт объёма, онлайн-оплата.</p>
+</div>
+<div><div class="mono">Разделы</div><div class="ft__list"><a href="index.html" class="on">Главная</a><a href="beton.html">Бетон</a><a href="dostavka.html">Доставка</a><a href="kalkulyator.html">Калькулятор</a><a href="oplata.html">Оплата</a><a href="kontakty.html">Контакты</a></div></div>
+<div><div class="mono">Ремонт</div><div class="ft__list"><a href="https://teamfastaiby.github.io/alvisgruz-remont-gruzovikov-mogilev/" target="_blank" rel="noopener">Ремонт грузовиков<br>АлвисГруз</a></div></div>
+<div><div class="mono">Контакты</div><div class="ft__list"><a href="tel:+375336444442">+375 (33) 644-44-42</a><span style="opacity:.78">Славгородское шоссе, 24Вк2, Могилёв</span><a href="https://wa.me/375336444442" target="_blank" rel="noopener">WhatsApp</a></div></div>
+</div>
+<div class="ft__b"><span>© <span id="yr">2026</span> ООО «АлвисГруз». Бетон с доставкой, Могилёв.</span><span>Цены и наличие марок — по телефону</span></div>
+</div></footer>
+<div class="mbar"><a class="btn btn--ghost" href="tel:+375336444442">Позвонить</a><a class="btn" href="kalkulyator.html">Рассчитать бетон</a></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

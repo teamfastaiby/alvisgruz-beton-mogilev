@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Калькулятор бетона — расчёт объёма и заказ онлайн | АлвисГруз</title>
+<meta name="description" content="Калькулятор объёма бетона: длина, ширина, толщина. Расчёт кубатуры, выбор марки М100–М400, заказ и онлайн-оплата. Могилёв, +375 (33) 644-44-42.">
+<meta property="og:title" content="Калькулятор бетона — расчёт объёма и заказ онлайн | АлвисГруз">
+<meta property="og:description" content="Калькулятор объёма бетона: длина, ширина, толщина. Расчёт кубатуры, выбор марки М100–М400, заказ и онлайн-оплата. Могилёв, +375 (33) 644-44-42.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800;900&family=Onest:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23B33A21'/%3E%3Cpath d='M8 20h16M8 13h16' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="hd"><div class="wrap hd__in">
+<a class="logo" href="index.html"><i>АГ</i><span>АлвисГруз · Бетон<s>продажа и доставка · Могилёв</s></span></a>
+<nav class="nav"><a href="index.html">Главная</a><a href="beton.html">Бетон</a><a href="dostavka.html">Доставка</a><a href="kalkulyator.html" class="on">Калькулятор</a><a href="oplata.html">Оплата</a><a href="kontakty.html">Контакты</a></nav>
+<div class="hd__act"><a class="hd__tel" href="tel:+375336444442">+375 (33) 644-44-42</a><a class="btn btn--sm" href="https://wa.me/375336444442" target="_blank" rel="noopener">Заказать</a><button class="burger" aria-label="Меню"><s></s><s></s><s></s></button></div>
+</div></header>
+<section class="hero"><div class="wrap"><div class="hero__grid">
+<div><div class="kick r">Калькулятор</div><h1 class="r">Калькулятор<br>бетона и заказ</h1><p class="lead r d1">Введите размеры конструкции и выберите марку — покажем объём и перейдём к заказу. Оплатить можно картой онлайн, через ЕРИП или по счёту.</p>
+<div class="hero__btns r d2"><a class="btn" href="kalkulyator.html">Рассчитать объём</a><a class="btn btn--ghost" href="tel:+375336444442">+375 (33) 644-44-42</a></div></div>
+<div class="hero__fig r d2"><img src="assets/img/screed.jpg" alt=""><div class="hero__badge"><b>М100–М400</b><span>марки бетона</span></div></div>
+</div></div></section><section class="sec sec--white" id="calc"><div class="wrap">
+<div class="sec__hd"><div><div class="mono r">Расчёт</div><h2 class="r d1">Объём бетона и заказ</h2><p class="lead r d2">Считаем кубатуру по размерам конструкции. Дальше — заказ, подтверждение и оплата.</p></div><a class="btn btn--ghost r d2" href="beton.html">Марки бетона</a></div>
+<div class="calc" id="calcForm">
+<form class="calc__form r d1" onsubmit="return false">
+<div class="fld"><label>Размеры конструкции, метры</label><div class="fld--3">
+<input id="cL" type="text" inputmode="decimal" placeholder="длина" value="10">
+<input id="cW" type="text" inputmode="decimal" placeholder="ширина" value="8">
+<input id="cH" type="text" inputmode="decimal" placeholder="толщина" value="0,2">
+</div></div>
+<div class="fld"><label>Марка бетона</label><div class="grades"><button type="button" class="grade" data-g="M100">M100</button><button type="button" class="grade" data-g="M150">M150</button><button type="button" class="grade" data-g="M200">M200</button><button type="button" class="grade" data-g="M250">M250</button><button type="button" class="grade on" data-g="M300">M300</button><button type="button" class="grade" data-g="M350">M350</button><button type="button" class="grade" data-g="M400">M400</button></div></div>
+<div class="fld"><label>Адрес доставки</label><input id="cAddr" type="text" placeholder="Могилёв, ул. ..."></div>
+<div class="fld"><label>Дата заливки</label><input id="cDate" type="date"></div>
+<button class="btn" id="rGo" type="button">Перейти к заказу</button>
+</form>
+<div class="rcpt r d2">
+<div class="rcpt__hd"><span class="mono">Ваш заказ</span><span class="mono">АлвисГруз</span></div>
+<div class="rcpt__row"><span>Объём бетона</span><b id="rVol">0 м³</b></div>
+<div class="rcpt__row"><span>Марка</span><b id="rGrade">M300</b></div>
+<div class="rcpt__row"><span>Доставка</span><b>миксером</b></div>
+<div class="rcpt__sum"><span class="mono">Стоимость</span><b id="rSum">по счёту</b></div>
+<p class="rcpt__note" id="rNote">Цену считаем по объёму, марке и адресу: менеджер пришлёт счёт и ссылку на оплату.</p>
+</div>
+</div></div></section>
+<section class="sec"><div class="wrap"><div class="sec__hd"><div><div class="mono r">Как считаем</div><h2 class="r d1">Формула простая</h2><p class="lead r d2">Объём = длина × ширина × толщина. Это то, что видит миксер в кубах. Дальше стоимость зависит от марки и доставки.</p></div></div>
+<div class="grid3">
+<div class="card r d1"><h3>Пример: плита 10 × 8 м</h3><p>Толщина 0,2 м → 16 м³. Под плиту обычно берут М300.</p></div>
+<div class="card r d2"><h3>Пример: стяжка 6 × 4 м</h3><p>Толщина 0,1 м → 2,4 м³. Под стяжку достаточно М150–М200.</p></div>
+<div class="card r d3"><h3>Пример: лента фундамента</h3><p>Посчитайте по секциям: длина × ширина ленты × высота, и сложите результаты.</p></div>
+</div>
+<p class="rcpt__note" style="margin-top:18px">Расчёт ориентировочный. На сложных конструкциях (лестницы, колонны, фигурные элементы) лучше пришлите чертёж или размеры — посчитаем вместе.</p>
+</div></section>
+<section class="sec sec--sand"><div class="wrap">
+<div class="sec__hd"><div><div class="mono r">Оплата</div><h2 class="r d1">Как можно оплатить бетон</h2><p class="lead r d2">Картой онлайн, через ЕРИП или по счёту для организаций. Оплата — после подтверждения объёма и графика подачи.</p></div><a class="btn btn--ghost r d2" href="oplata.html">Подробнее об оплате</a></div>
+<div class="pay">
+<div class="pay__c r d1"><i>💳</i><h3>Картой онлайн</h3><p>Оплата банковской картой на защищённой странице платёжного провайдера. Чек приходит на почту.</p><a class="btn btn--sm" href="oplata.html">Как оплатить</a></div>
+<div class="pay__c r d2"><i>📱</i><h3>ЕРИП</h3><p>Оплата из приложения банка по коду. Подходит, если платите со счёта физлица или организации.</p><a class="btn btn--sm btn--ghost" href="oplata.html">Инструкция</a></div>
+<div class="pay__c r d3"><i>🏢</i><h3>По счёту</h3><p>Для юрлиц: выставляем счёт, работаем по договору, закрывающие документы.</p><a class="btn btn--sm btn--ghost" href="oplata.html">Условия</a></div>
+</div></div></section>
+<footer class="ft"><div class="wrap">
+<div class="ft__grid">
+<div>
+<a class="logo" href="index.html" style="color:#fff"><i>АГ</i><span>АлвисГруз · Бетон<s style="color:rgba(255,255,255,.5)">продажа и доставка · Могилёв</s></span></a>
+<p style="margin-top:16px;font-size:14.6px;color:rgba(255,255,255,.7);max-width:34ch">Бетон с доставкой миксером по Могилёву и области. Подбор марки, расчёт объёма, онлайн-оплата.</p>
+</div>
+<div><div class="mono">Разделы</div><div class="ft__list"><a href="index.html">Главная</a><a href="beton.html">Бетон</a><a href="dostavka.html">Доставка</a><a href="kalkulyator.html" class="on">Калькулятор</a><a href="oplata.html">Оплата</a><a href="kontakty.html">Контакты</a></div></div>
+<div><div class="mono">Ремонт</div><div class="ft__list"><a href="https://teamfastaiby.github.io/alvisgruz-remont-gruzovikov-mogilev/" target="_blank" rel="noopener">Ремонт грузовиков<br>АлвисГруз</a></div></div>
+<div><div class="mono">Контакты</div><div class="ft__list"><a href="tel:+375336444442">+375 (33) 644-44-42</a><span style="opacity:.78">Славгородское шоссе, 24Вк2, Могилёв</span><a href="https://wa.me/375336444442" target="_blank" rel="noopener">WhatsApp</a></div></div>
+</div>
+<div class="ft__b"><span>© <span id="yr">2026</span> ООО «АлвисГруз». Бетон с доставкой, Могилёв.</span><span>Цены и наличие марок — по телефону</span></div>
+</div></footer>
+<div class="mbar"><a class="btn btn--ghost" href="tel:+375336444442">Позвонить</a><a class="btn" href="kalkulyator.html">Рассчитать бетон</a></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

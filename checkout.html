@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Оплата заказа бетона — АлвисГруз, Могилёв</title>
+<meta name="description" content="Оплата заказа бетона: картой онлайн, через ЕРИП или по счёту. Проверьте объём и марку перед оплатой.">
+<meta property="og:title" content="Оплата заказа бетона — АлвисГруз, Могилёв">
+<meta property="og:description" content="Оплата заказа бетона: картой онлайн, через ЕРИП или по счёту. Проверьте объём и марку перед оплатой.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800;900&family=Onest:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23B33A21'/%3E%3Cpath d='M8 20h16M8 13h16' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="hd"><div class="wrap hd__in">
+<a class="logo" href="index.html"><i>АГ</i><span>АлвисГруз · Бетон<s>продажа и доставка · Могилёв</s></span></a>
+<nav class="nav"><a href="index.html">Главная</a><a href="beton.html">Бетон</a><a href="dostavka.html">Доставка</a><a href="kalkulyator.html">Калькулятор</a><a href="oplata.html" class="on">Оплата</a><a href="kontakty.html">Контакты</a></nav>
+<div class="hd__act"><a class="hd__tel" href="tel:+375336444442">+375 (33) 644-44-42</a><a class="btn btn--sm" href="https://wa.me/375336444442" target="_blank" rel="noopener">Заказать</a><button class="burger" aria-label="Меню"><s></s><s></s><s></s></button></div>
+</div></header>
+
+<section class="sec" style="padding-top:clamp(30px,4vw,54px)"><div class="wrap">
+<div class="mono r">Оплата заказа</div>
+<h1 class="r d1" style="margin:10px 0 8px">Оплата заказа бетона</h1>
+<p class="lead r d2">Проверьте объём и марку, выберите способ оплаты. Если суммы ещё нет — менеджер подтвердит стоимость и пришлёт ссылку.</p>
+<div class="calc" id="checkout" style="margin-top:30px">
+<div class="rcpt r d2">
+<div class="rcpt__hd"><span class="mono">Ваш заказ</span><span class="mono">АлвисГруз</span></div>
+<div class="rcpt__row"><span>Объём бетона</span><b id="oVol">—</b></div>
+<div class="rcpt__row"><span>Марка</span><b id="oGrade">—</b></div>
+<div class="rcpt__row"><span>Адрес</span><b id="oAddr">—</b></div>
+<div class="rcpt__row"><span>Доставка</span><b>миксером</b></div>
+<div class="rcpt__sum"><span class="mono">К оплате</span><b id="oSum">по счёту</b></div>
+<p class="rcpt__note">Сумма фиксируется после подтверждения менеджером: учитываются марка, объём и расстояние доставки.</p>
+<a class="btn btn--ghost" style="margin-top:16px;width:100%" href="kalkulyator.html">Изменить заказ</a>
+</div>
+<div class="r d3">
+<div class="grid2" style="grid-template-columns:1fr;gap:12px">
+<button class="btn" id="payCard" type="button">Оплатить картой онлайн</button>
+<button class="btn btn--indigo" id="payErip" type="button">Оплатить через ЕРИП</button>
+<button class="btn btn--ghost" id="payInvoice" type="button">Запросить счёт для юрлица</button>
+</div>
+<p class="note-box" id="payNote">Онлайн-приём карт на сайте подключается платёжным провайдером. Пока кнопка не активна — позвоните, и мы пришлём ссылку на оплату или счёт.</p>
+<p class="note-box note-box--green" id="eripBox"></p>
+<div class="rcpt r" style="margin-top:16px">
+<div class="rcpt__hd"><span class="mono">Памятка</span><span class="mono">Безопасность</span></div>
+<div class="rcpt__row"><span>Данные карты</span><b>вводятся у провайдера</b></div>
+<div class="rcpt__row"><span>Мы не храним</span><b>номера карт</b></div>
+<div class="rcpt__sum"><span class="mono">Поддержка</span><b><a href="tel:+375336444442">+375 (33) 644-44-42</a></b></div>
+</div>
+</div>
+</div></div></section>
+
+<footer class="ft"><div class="wrap">
+<div class="ft__grid">
+<div>
+<a class="logo" href="index.html" style="color:#fff"><i>АГ</i><span>АлвисГруз · Бетон<s style="color:rgba(255,255,255,.5)">продажа и доставка · Могилёв</s></span></a>
+<p style="margin-top:16px;font-size:14.6px;color:rgba(255,255,255,.7);max-width:34ch">Бетон с доставкой миксером по Могилёву и области. Подбор марки, расчёт объёма, онлайн-оплата.</p>
+</div>
+<div><div class="mono">Разделы</div><div class="ft__list"><a href="index.html">Главная</a><a href="beton.html">Бетон</a><a href="dostavka.html">Доставка</a><a href="kalkulyator.html">Калькулятор</a><a href="oplata.html" class="on">Оплата</a><a href="kontakty.html">Контакты</a></div></div>
+<div><div class="mono">Ремонт</div><div class="ft__list"><a href="https://teamfastaiby.github.io/alvisgruz-remont-gruzovikov-mogilev/" target="_blank" rel="noopener">Ремонт грузовиков<br>АлвисГруз</a></div></div>
+<div><div class="mono">Контакты</div><div class="ft__list"><a href="tel:+375336444442">+375 (33) 644-44-42</a><span style="opacity:.78">Славгородское шоссе, 24Вк2, Могилёв</span><a href="https://wa.me/375336444442" target="_blank" rel="noopener">WhatsApp</a></div></div>
+</div>
+<div class="ft__b"><span>© <span id="yr">2026</span> ООО «АлвисГруз». Бетон с доставкой, Могилёв.</span><span>Цены и наличие марок — по телефону</span></div>
+</div></footer>
+<div class="mbar"><a class="btn btn--ghost" href="tel:+375336444442">Позвонить</a><a class="btn" href="kalkulyator.html">Рассчитать бетон</a></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
